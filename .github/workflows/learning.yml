@@ -2,9 +2,10 @@ name: Publish daily maths practice
 on:
   push:
     paths: ['learning/learning-bank.py', 'learning/learning_english.py', 'learning/learning_visuals.py', '.github/workflows/learning.yml']
-  schedule:
-    # Brisbane 05:15 (UTC+10, no daylight saving); hosted schedules may run late.
-    - cron: '15 19 * * *'
+  # Scheduled runs paused by the project owner on 2026-11-30.
+  # schedule:
+  #   # Brisbane 05:15 (UTC+10, no daylight saving); hosted schedules may run late.
+  #   - cron: '15 19 * * *'
   workflow_dispatch:
 permissions:
   contents: write

@@ -1,407 +1,407 @@
 {
-  "version": "0.2.154",
-  "notes": "书库新增管理书籍入口，可管理收藏、查看信息、删除单册或整套分卷作品；改善管理状态、遥控器焦点及取消删除行为。Android/Quest 新增本机 YouTube 播放诊断日志，记录缓冲、重连及恢复状态，用于排查播放中断；日志轮转保存，不自动上传。",
+  "version": "0.2.155",
+  "notes": "Android 手机/电视新增 Gofile 分享播放，支持分享密码、文件夹、续播和上下个；本地新增最近播放记录，按用户保存进度，点记录继续播放。YouTube 在启动后后台更新节目列表，进入页面后倒数5秒从第一条播放；播放失败后保留恢复档位并暂停预加载。各端改善返回操作，先返回点播再退出；修复专用采集端启动检查及内存配置。",
   "files": [
     {
-      "name": "tuaotv-mobile-0.2.154.apk",
-      "bytes": 112911063,
-      "sha256": "8a4486e566f21b569b90c4dda9740eef059381949cd817c0d84af5fba58effbd",
+      "name": "tuaotv-mobile-0.2.155.apk",
+      "bytes": 113009563,
+      "sha256": "858f71bb90ebbe04691f290993f7f40c537baf01b5beb70ddd44822c899e9379",
       "parts": [
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/8a4486e566f2/000.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/858f71bb90eb/000.bin",
           "bytes": 25165824,
-          "sha256": "80325332bc1a62678e28c081fe0a41a95658e5fb2549d2b05267f631f813f7d9"
+          "sha256": "c2ac01178257a507769d81ebb8f80b209dbcd0945d2e8c71a4c5eef8d6be3d3a"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/8a4486e566f2/001.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/858f71bb90eb/001.bin",
           "bytes": 25165824,
-          "sha256": "d29fc0ae13fda0a7a3742294b4d7e18dcec308afaf17af21d93f0712c88000cc"
+          "sha256": "9d4ebf7aafa13f28d65df91d6b95d6af3b8cee273dd5128cd4d1cf14ec562138"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/8a4486e566f2/002.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/858f71bb90eb/002.bin",
           "bytes": 25165824,
-          "sha256": "279844e060cd973aa0d6557a48988a4ed86415f5b79c1169371122970fbf56cf"
+          "sha256": "043c0e8ed83b9b30b273fc70c821541f7bae6c70f33be4e741531b32ac526372"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/8a4486e566f2/003.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/858f71bb90eb/003.bin",
           "bytes": 25165824,
-          "sha256": "e26580220d00cbca4346411e3a4bf64cf4815e8fc0d5e037bd67cfe8765eb602"
+          "sha256": "f1b811af9f26f7571d99009316d61903308c1887bc7cf515329944002851de68"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/8a4486e566f2/004.bin",
-          "bytes": 12247767,
-          "sha256": "15314a42ece3a7f8e19bd48997920a4c66dcd488fea60542449fa8d26aa036c7"
+          "url": "https://tuaotv.com/downloads/release-0.2.155/858f71bb90eb/004.bin",
+          "bytes": 12346267,
+          "sha256": "7e10df3f508f549dd2d6df2308c68e1ff9f586245d7413714d5362014bca1738"
         }
       ]
     },
     {
-      "name": "tuaotv-tv-0.2.154.apk",
-      "bytes": 112846692,
-      "sha256": "fc441c991b7dcef8a59c1278487b45ee574b7cd3e31889382ee7a9b879ff251d",
+      "name": "tuaotv-tv-0.2.155.apk",
+      "bytes": 112945204,
+      "sha256": "a77de74fc77b82934b112abc224dbfe07a290320ed945f95e0d6ec905f0244cc",
       "parts": [
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/fc441c991b7d/000.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/a77de74fc77b/000.bin",
           "bytes": 25165824,
-          "sha256": "a25345f1e163783bf137f4c5c93b6b2d2212ea711c93e5aecf7138e597c7639e"
+          "sha256": "d0bc8d36e88c57cce274399b0ff1185165cec700f447c672dbaf03e0ea96cbac"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/fc441c991b7d/001.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/a77de74fc77b/001.bin",
           "bytes": 25165824,
-          "sha256": "9010d440804428881d67bd5f8169b36dc48dbe96878b03e29c506b0200ab17dc"
+          "sha256": "dedbccfc8f9dd0824ff0b25a38c8c01046d38c02b20664aef7fc483918a71f54"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/fc441c991b7d/002.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/a77de74fc77b/002.bin",
           "bytes": 25165824,
-          "sha256": "39b5e2cec8765241f1acdeffc0efb339777afd591b850c83cb1150a71dad38f5"
+          "sha256": "41fee92b60dc6c6986672b1fd102332d8aedcfab3880662fb232211203eacbc9"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/fc441c991b7d/003.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/a77de74fc77b/003.bin",
           "bytes": 25165824,
-          "sha256": "692dfc37234cd8388f96a6e710cc66a65f909febe7797703ad5b1c4b803cc2a8"
+          "sha256": "58af0b9739a0245e42046f21d977af459de68e44eabebc846a01aa9c6b82a6c8"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/fc441c991b7d/004.bin",
-          "bytes": 12183396,
-          "sha256": "29a9a0cb6ad5b96009a681dc14f033946cf1f7c4eb369c73de8518f9a63f5324"
+          "url": "https://tuaotv.com/downloads/release-0.2.155/a77de74fc77b/004.bin",
+          "bytes": 12281908,
+          "sha256": "61c464db324acd8a12d606208c0909021c3587809762e2c43226b2b05ec5dea5"
         }
       ]
     },
     {
-      "name": "tuaotv-tv-original-0.2.154.apk",
-      "bytes": 112846688,
-      "sha256": "cb8f4e77b2c97173a870d696074c27de85d4292536f763cffcd401f7a0dae0cb",
+      "name": "tuaotv-tv-original-0.2.155.apk",
+      "bytes": 112945188,
+      "sha256": "024e5e8fe7440f1754153727eb23da3c094bf627337ec8730d538b5067c63121",
       "parts": [
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/cb8f4e77b2c9/000.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/024e5e8fe744/000.bin",
           "bytes": 25165824,
-          "sha256": "769c7966f60fabe498a0aac7b0e45b93d28c0cd920fb1f819c1301f35e75630c"
+          "sha256": "8cfceaa27f1c4dbbbe18140b7ca4db22752978a9b30e2344ca7baa630383304b"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/cb8f4e77b2c9/001.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/024e5e8fe744/001.bin",
           "bytes": 25165824,
-          "sha256": "9010d440804428881d67bd5f8169b36dc48dbe96878b03e29c506b0200ab17dc"
+          "sha256": "dedbccfc8f9dd0824ff0b25a38c8c01046d38c02b20664aef7fc483918a71f54"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/cb8f4e77b2c9/002.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/024e5e8fe744/002.bin",
           "bytes": 25165824,
-          "sha256": "39b5e2cec8765241f1acdeffc0efb339777afd591b850c83cb1150a71dad38f5"
+          "sha256": "41fee92b60dc6c6986672b1fd102332d8aedcfab3880662fb232211203eacbc9"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/cb8f4e77b2c9/003.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/024e5e8fe744/003.bin",
           "bytes": 25165824,
-          "sha256": "692dfc37234cd8388f96a6e710cc66a65f909febe7797703ad5b1c4b803cc2a8"
+          "sha256": "58af0b9739a0245e42046f21d977af459de68e44eabebc846a01aa9c6b82a6c8"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/cb8f4e77b2c9/004.bin",
-          "bytes": 12183392,
-          "sha256": "d0a68ab269a35996f36dd7042cdbeaba961f91ae67a5ac6e61110150238d06e6"
+          "url": "https://tuaotv.com/downloads/release-0.2.155/024e5e8fe744/004.bin",
+          "bytes": 12281892,
+          "sha256": "847d840116dd3e53c022e60e399be7b157e5e35fbbeb08c353e4d9a74a9d57c9"
         }
       ]
     },
     {
-      "name": "tuaotv-0.2.154-mac-arm64.dmg",
-      "bytes": 220332624,
-      "sha256": "a8097c0ced9f2485fa5eeeb82e9ea0f0958b7879d45fe9d2c486843b4028e16a",
+      "name": "tuaotv-0.2.155-mac-arm64.dmg",
+      "bytes": 220332952,
+      "sha256": "63f8c95c9d8e98bff30cc301f55d200e9ecbff7dea6f63cbf1eb974fb93541f8",
       "parts": [
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/a8097c0ced9f/000.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/63f8c95c9d8e/000.bin",
           "bytes": 25165824,
-          "sha256": "507102c8ddff07d247c18ffb491a0be69c7022a675950efda4ab05fa62626d88"
+          "sha256": "1880617154347775cb2024b1ccdac817489e32eff65334ebed0495ea2407ef20"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/a8097c0ced9f/001.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/63f8c95c9d8e/001.bin",
           "bytes": 25165824,
-          "sha256": "a0ab5051130390d1dd91e2a1316851ccb2eb2678cf225950b818fd5bcfe5723c"
+          "sha256": "dcbb6d25529305a1010b4ca04817e972bc7871fd5ddd7ec4e80f72a4d47d1c72"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/a8097c0ced9f/002.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/63f8c95c9d8e/002.bin",
           "bytes": 25165824,
-          "sha256": "da6c4facddcce51fc86b3bded261ac8dd61c7bfdb2eff0bacfccfa4ef487946f"
+          "sha256": "8bf4750828756c0a7c7bb5c42cc0edbdb00283f083de082b25696e4e47c53ba7"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/a8097c0ced9f/003.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/63f8c95c9d8e/003.bin",
           "bytes": 25165824,
-          "sha256": "2abdad774bb7a03fb0418bbeafd1c3b4fd4b0028f51b3dd6cbd9c5929c35533f"
+          "sha256": "72e875c5903001514528a661529945c6dc3cd176be9f184dab9775f3b2acfdfc"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/a8097c0ced9f/004.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/63f8c95c9d8e/004.bin",
           "bytes": 25165824,
-          "sha256": "72aaa660a0f0ce8217f85db2c344427fa4be5eb740348aaf44b1b5a615601382"
+          "sha256": "756c1ce85fd3d3c4438591e1a98b28b46740f7ad1cd43fef75dfd0662ad266f9"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/a8097c0ced9f/005.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/63f8c95c9d8e/005.bin",
           "bytes": 25165824,
-          "sha256": "2f4067b08efef567f04d74866e51dee85a34a98a1d4e8dc67f8476aff6a45e8f"
+          "sha256": "7b1e49d45b79fb6d26d3e83dfa9ac2b43b65fb6743bf1b01de97dab608c1844d"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/a8097c0ced9f/006.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/63f8c95c9d8e/006.bin",
           "bytes": 25165824,
-          "sha256": "7032a04ccfced8fefbea6febbf602b9a0707873d67652abacf8847c36ce3e22c"
+          "sha256": "eb893df1be03ab21826aee6928bb501cfabd9f5b467285256a4cfcfaf23e350a"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/a8097c0ced9f/007.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/63f8c95c9d8e/007.bin",
           "bytes": 25165824,
-          "sha256": "a2674b7d8eb0c239db3bf516f7c5ee8ab7307e299d126161d4d9b9e6f4d9aa0f"
+          "sha256": "903ca9e011d0089ae46dd358abc60b3dc411095e340b4d7b75964ef8a7134092"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/a8097c0ced9f/008.bin",
-          "bytes": 19006032,
-          "sha256": "bd8eb94a3e76af58324da6833888a508d540c46d5035d59f681bcf70bb2af79f"
+          "url": "https://tuaotv.com/downloads/release-0.2.155/63f8c95c9d8e/008.bin",
+          "bytes": 19006360,
+          "sha256": "da41b18fb8dff566e163535cdfb5bc084bdd21132cccdbd191ae655dc7c7dfbc"
         }
       ]
     },
     {
-      "name": "tuaotv-0.2.154-mac-arm64.zip",
-      "bytes": 221252004,
-      "sha256": "78def049a212dcd7f22c6935a073b2d00e0450ee126afecc29b132676ea145cf",
+      "name": "tuaotv-0.2.155-mac-arm64.zip",
+      "bytes": 221250770,
+      "sha256": "f929e1069dcf82186736fd26bc3bc06bf57ef53d8751e9126fb26417c0c24290",
       "parts": [
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/78def049a212/000.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/f929e1069dcf/000.bin",
           "bytes": 25165824,
-          "sha256": "528bfe6ecd4ebd092da4911f53b0ec33dce9f19839863b305b29617179531024"
+          "sha256": "22c5d6e347265d46b48d9f97ca4dbd8e1bc37cf5ae1968de2c56077aaaed6b0d"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/78def049a212/001.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/f929e1069dcf/001.bin",
           "bytes": 25165824,
-          "sha256": "71e5fc5827716482c0a676d69af3553a3928967bb99edca0f4d911b20014e1e3"
+          "sha256": "90884e26876b0f59b8dcd97199047a8e9047768660b557ffadc70d97d0244794"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/78def049a212/002.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/f929e1069dcf/002.bin",
           "bytes": 25165824,
-          "sha256": "cf882a637035ccf0ea94b61fe247c5cf796292eaae5d9545ed148dc544daac8a"
+          "sha256": "189ad3a0434973773e02a11ccdc56142d18384985073e1f7e2364c6ae92b3b7a"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/78def049a212/003.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/f929e1069dcf/003.bin",
           "bytes": 25165824,
-          "sha256": "0593fa43018cd3e4298181de897b1cdf9678de176ad3ca86532e1ad7537945a6"
+          "sha256": "19beb0131c7acbaf29aafa019370ef209b12e88906989127ea09958576a25fd1"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/78def049a212/004.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/f929e1069dcf/004.bin",
           "bytes": 25165824,
-          "sha256": "aad41379694fd9630478af7d6dd8e8a157e8b6c3f15ee0aa21800e7b872c3ea0"
+          "sha256": "13787ac89aa85eab5bcf6a6d63d479152cf37699fd75bf3cca3963a5e2132321"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/78def049a212/005.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/f929e1069dcf/005.bin",
           "bytes": 25165824,
-          "sha256": "b94872b0064d309175ab36fa5a63487b5a63ad904115313e2a15bb77612633c8"
+          "sha256": "4b5bec46df43b5cf9362d46342edd898bff9c36a970b05c086ebf2abbbfd15d3"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/78def049a212/006.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/f929e1069dcf/006.bin",
           "bytes": 25165824,
-          "sha256": "2b44fbb9f2eb7aa8f5478af7cb168240f127c456477ed0461ae4f019a2d401b7"
+          "sha256": "33cb95594b278490496f9780844246716e81c64537bddfe96a085d728e8b20d8"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/78def049a212/007.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/f929e1069dcf/007.bin",
           "bytes": 25165824,
-          "sha256": "f732236d42fbecc6dc66599c20c810f7c6892c10e2dbafc4dd2c0c35a17d5ed0"
+          "sha256": "ee0d9cd4aee1e89030bd2167f47b435c52e648fbfd0a39b5582ec6ef787c5258"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/78def049a212/008.bin",
-          "bytes": 19925412,
-          "sha256": "4711e20afddb6914ac8b92f6224beaa25ce5de0dac458bb846b4de1ad6837def"
+          "url": "https://tuaotv.com/downloads/release-0.2.155/f929e1069dcf/008.bin",
+          "bytes": 19924178,
+          "sha256": "edddffcf99207de37c1fdb346a2f6e612d7d5e8fa79d5445940c597e73fa5f1f"
         }
       ]
     },
     {
-      "name": "tuaotv-0.2.154-mac-x64.dmg",
-      "bytes": 226980373,
-      "sha256": "86d179367c236dc44e93d9f4cc205be40cf4398b3be07235c16986a5df284ffe",
+      "name": "tuaotv-0.2.155-mac-x64.dmg",
+      "bytes": 226980661,
+      "sha256": "6c6a4259643bf6e50cb6d10558cb590be7f10522ed2a1dfd45c085d3946c3160",
       "parts": [
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/86d179367c23/000.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/6c6a4259643b/000.bin",
           "bytes": 25165824,
-          "sha256": "ec4789c8d01b8c14799a6da4e5686fd7d336d4ab048a3f1a98a20ab81ea75848"
+          "sha256": "49bc4413dfd42098f7acb910cb1747f56583a5a5dd31d7c8249c44f756bc29f0"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/86d179367c23/001.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/6c6a4259643b/001.bin",
           "bytes": 25165824,
-          "sha256": "dc4e8cbfcb6a3e39a7391fee2fe3e74da8824fc6d11975971b7dfd1508500977"
+          "sha256": "f4afc972ead8963171024fdda887f76c716b2157d8d096e097f3bd9fc2572e38"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/86d179367c23/002.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/6c6a4259643b/002.bin",
           "bytes": 25165824,
-          "sha256": "1467b7d8f6619ea8ff50922a25242b98f20aefd9b34bc4f175a7dcc414466381"
+          "sha256": "3a186186b5ad12184f08452044990cad4ce4291cebcf3eb7de966f13b0ce406a"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/86d179367c23/003.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/6c6a4259643b/003.bin",
           "bytes": 25165824,
-          "sha256": "941ad3cf1c416f1b74b54f4f2ae1c7b95448b738e85bd09ce16d45a5531aabbf"
+          "sha256": "5f494b01eb54bf8dc1b3a33ba41335a3b8d79c1812442f031a9621240f956515"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/86d179367c23/004.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/6c6a4259643b/004.bin",
           "bytes": 25165824,
-          "sha256": "c52b821229a51d5f18bbde8cf1de2c3b3dfd71090d84cec785641a210c9ea528"
+          "sha256": "dc37564959f5699c2e88254962352a4382677227e6f3c963fda540f5b2d332da"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/86d179367c23/005.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/6c6a4259643b/005.bin",
           "bytes": 25165824,
-          "sha256": "4a359d6e4516c6cef35c839469876ba6c44095e59af48b37a345834959936c5c"
+          "sha256": "91c956ab12b9552a7e95abaf83e2e85df7d149205299d0959affa9db70f249d1"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/86d179367c23/006.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/6c6a4259643b/006.bin",
           "bytes": 25165824,
-          "sha256": "140ad370268f73fe154e2a204dfa7e8f37083e38d77c87e4dbe99205fc10d049"
+          "sha256": "8e1ea0c0186005be3dc5f5134446af1ebd916e2e6bf5fcc3fbf5aed0550d08d8"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/86d179367c23/007.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/6c6a4259643b/007.bin",
           "bytes": 25165824,
-          "sha256": "f1ebcbe84eef7c2ec86e8d47a97ec4f4464b5f014203e262a8a59a96394106a3"
+          "sha256": "644d573b0f35d6fc8f490ff1cb8165b2972b8ac698e89063abbd7ab283092d75"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/86d179367c23/008.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/6c6a4259643b/008.bin",
           "bytes": 25165824,
-          "sha256": "5576449c9535f1a6c1319d638fccc5c691b968aa4277a774ba2797b77b51f7c6"
+          "sha256": "3c1f5447186046735233691afcd133bcd3aefd4066e2508364923259f1fbf061"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/86d179367c23/009.bin",
-          "bytes": 487957,
-          "sha256": "656f889788e35943f963baef497c7e889757c121466a7c77bf968f5a8658fc31"
+          "url": "https://tuaotv.com/downloads/release-0.2.155/6c6a4259643b/009.bin",
+          "bytes": 488245,
+          "sha256": "addc6c336178b23dcf65229e6c01071afdc6af57fc7b3129aa6eb520e6326cf4"
         }
       ]
     },
     {
-      "name": "tuaotv-0.2.154-mac-x64.zip",
-      "bytes": 227897679,
-      "sha256": "0bf04065dcd2e41ce6ef72dcba10d6ca70d4b4dc87271de4c35c302a614c5907",
+      "name": "tuaotv-0.2.155-mac-x64.zip",
+      "bytes": 227896444,
+      "sha256": "3f3e1a87cdcdfb71a837bc5561651bf7290aaa16cf7337bc409adfee10e74828",
       "parts": [
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/0bf04065dcd2/000.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/3f3e1a87cdcd/000.bin",
           "bytes": 25165824,
-          "sha256": "6024d62889829a6ba10f25e857269112479f8783441ec050a5e1c0e5f55a2352"
+          "sha256": "98d974fbbabbc7b5d82b8ca76b0e5768f301857238c746498161b8a48019c891"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/0bf04065dcd2/001.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/3f3e1a87cdcd/001.bin",
           "bytes": 25165824,
-          "sha256": "2a546d99b5ee1f63cf5fbab090558ccbf33e56ac3ec26141512b5b81533d6f2e"
+          "sha256": "52c158893a06763578cc3e61e98807b93108e77088ee906ac39b985ec2dae482"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/0bf04065dcd2/002.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/3f3e1a87cdcd/002.bin",
           "bytes": 25165824,
-          "sha256": "bab7f1223b3f125109ca118f4f4fb309519e06685e36d6e8a9a71e329c93aec5"
+          "sha256": "80a42570b1fac7b9e6937d167f1768387bdf5e62462ad829e84098f21518e9a4"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/0bf04065dcd2/003.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/3f3e1a87cdcd/003.bin",
           "bytes": 25165824,
-          "sha256": "75949701a4f3daa6157f9a98f23e7b9f29fa4fcf518acb41de4cd25362c00bcb"
+          "sha256": "a7b6c969736285a27b3b2498351d4bf0bd8a6f91c1070bec0d712771718e25b7"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/0bf04065dcd2/004.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/3f3e1a87cdcd/004.bin",
           "bytes": 25165824,
-          "sha256": "cb7d64541ecec8d5ec161b4a24bbb28e68b6caf08308eca2e7f04337c6fc0e44"
+          "sha256": "d1e7df73a8aa17e823486abc1b0f9b2980ebedbec2b9dac6cca3ea8ae1d17609"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/0bf04065dcd2/005.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/3f3e1a87cdcd/005.bin",
           "bytes": 25165824,
-          "sha256": "344871955dd99a24746faadd799cec4d6b7c27e668b726cb9258f620e32134a1"
+          "sha256": "a399a09149dcc9d706a12f57d740a5e08ccb93686e4b3c10b0422455bb1985db"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/0bf04065dcd2/006.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/3f3e1a87cdcd/006.bin",
           "bytes": 25165824,
-          "sha256": "399b2bdc9066d5090f542e45214d0385718011f5bf1cb26851c4837c301415ee"
+          "sha256": "68649b049204f2b29d620caa77ed75caf11a2f8b0152e524c2b572fdb67d2559"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/0bf04065dcd2/007.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/3f3e1a87cdcd/007.bin",
           "bytes": 25165824,
-          "sha256": "2af393a3c86e95ed60408532f0e59e40fa1fadc393c8886969ec690ba9d268fc"
+          "sha256": "1ab435f5e0a80619fa90b265d72e8337dab40bd7a1b43bb0349bbc7a2021b1a9"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/0bf04065dcd2/008.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/3f3e1a87cdcd/008.bin",
           "bytes": 25165824,
-          "sha256": "4c6853ebc95ca25dc536bb4d42458d5c532795da43f90ef18f275c253d6d60e4"
+          "sha256": "3e09ffb44e1bceb5196007cd392e73d6ab2b7d703bd0b82afe45090cc2815b06"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/0bf04065dcd2/009.bin",
-          "bytes": 1405263,
-          "sha256": "45afc28b7dbfad9ed7be4c0ab2da37d3c56308959835ba5f7cff9bfc077a9db0"
+          "url": "https://tuaotv.com/downloads/release-0.2.155/3f3e1a87cdcd/009.bin",
+          "bytes": 1404028,
+          "sha256": "4ff9d91e61f4fa61dddec23b85063865bdaa1a61c61aa44ed6bd2cb803fad4cb"
         }
       ]
     },
     {
-      "name": "tuaotv-Setup-0.2.154-x64.exe",
-      "bytes": 179883893,
-      "sha256": "93e9441fd4a02c95395ce811ba30d182e9a7d9ad771550859992db92f635e4b0",
+      "name": "tuaotv-Setup-0.2.155-x64.exe",
+      "bytes": 179885693,
+      "sha256": "118167904840ab846b91b9e782d9113eb46736137674f5c160109e801d209374",
       "parts": [
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/93e9441fd4a0/000.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/118167904840/000.bin",
           "bytes": 25165824,
-          "sha256": "b451bd4a9c2d2797235ada70359ed516f382a186cf365b614263964d060de687"
+          "sha256": "fb17fa0ee6af775d08f6eea0f91516bef3b7a5e1cb79c7e84131f229fcbcb0f6"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/93e9441fd4a0/001.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/118167904840/001.bin",
           "bytes": 25165824,
-          "sha256": "5a4c768567a481495d93326f3ab9c75561bfc2fefa06962a1e1fa9230d803927"
+          "sha256": "9f670f729462f2616f5544ae5d26456005e7f82922339eadb9281066d8715fa5"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/93e9441fd4a0/002.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/118167904840/002.bin",
           "bytes": 25165824,
-          "sha256": "6581b3334d448219a40e0f30dffd0ffee2f7bb34cddc20d41c90605e35a083aa"
+          "sha256": "a5de07f4ad508d7472e2ed70cd85a0b4271df7d04a8fa41f0218547f33a6c39c"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/93e9441fd4a0/003.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/118167904840/003.bin",
           "bytes": 25165824,
-          "sha256": "7da66e01e7c4bc51aceb23d2f0ab0949faf0ebeebcac24f418ccba1b9959ba00"
+          "sha256": "4c3274b767cbba651505e1d8bbf8204dc54d2603820b15973bc3cff1d680e55b"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/93e9441fd4a0/004.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/118167904840/004.bin",
           "bytes": 25165824,
-          "sha256": "9c5d906411abe54a3d5881ff5fc1c94030afb6d0af3e1b87951d96ded3df9458"
+          "sha256": "1caa225ab4c4717f84b8aecb73334452f8ea02d49eea2cd1fc517c1c2f986eaf"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/93e9441fd4a0/005.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/118167904840/005.bin",
           "bytes": 25165824,
-          "sha256": "01dbeced0fc02c439ec9e07e197fc0e762518e798bb0bcb646bb8a389945765a"
+          "sha256": "bffc32985e35bef20a11b6d075fe582dd8c71dfa4e64ac00f5a7c3011af9b49a"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/93e9441fd4a0/006.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/118167904840/006.bin",
           "bytes": 25165824,
-          "sha256": "c695b11e6a3df88218e4868ab5c94319bf659fd3c789ce948a814670a303f7bd"
+          "sha256": "8b18b72c12d961a2115a7c1b50d6e382838bafcbd277faff92e70819a04b67d4"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/93e9441fd4a0/007.bin",
-          "bytes": 3723125,
-          "sha256": "356a77b50c760c0cadb172a06b688c21f5ffacaf2c659a1485d01ff3f0a84797"
+          "url": "https://tuaotv.com/downloads/release-0.2.155/118167904840/007.bin",
+          "bytes": 3724925,
+          "sha256": "b4eed8ef944ee122e298cb5022163c31419de8a47d517f3e9b43a5847589e8c4"
         }
       ]
     },
     {
-      "name": "tuaotv-quest-0.2.154-quest.1.apk",
-      "bytes": 171398640,
-      "sha256": "6c26cbea9d40a3a6adee91b93898285a216afacc141d85c6cb3f952227b19050",
+      "name": "tuaotv-quest-0.2.155-quest.1.apk",
+      "bytes": 171677360,
+      "sha256": "5d1f1968589fd6deb873638d41aad92b588a3ca81aa54f4024eed93ed1ab0ecf",
       "parts": [
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/6c26cbea9d40/000.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/5d1f1968589f/000.bin",
           "bytes": 25165824,
           "sha256": "a06c12a2619348408ad1f2c2a543564100a65b82b03ea4ce571da5fe52230b6d"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/6c26cbea9d40/001.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/5d1f1968589f/001.bin",
           "bytes": 25165824,
-          "sha256": "eab344b879b4290f714acb0f41e5680f00a8dcb1ad3dc78a9cca72382d289b99"
+          "sha256": "305cf47fad98cab7e32809727c21543532a226bd9f4e75d2e9b542e42ea998eb"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/6c26cbea9d40/002.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/5d1f1968589f/002.bin",
           "bytes": 25165824,
-          "sha256": "0d372457ff1d985cec127380991bbde9b4018df5dc1b0662f8271fb914a76d5b"
+          "sha256": "70d6d8acfae79226121541e68ce6f91652fc995e64f9c736982c7698a97f46f0"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/6c26cbea9d40/003.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/5d1f1968589f/003.bin",
           "bytes": 25165824,
-          "sha256": "544896c2a9d5e1521e1d480bdbd709b0240bb925272720fdbd7bb1907fb0f0c0"
+          "sha256": "137d26fbf803aba0acd235b5cb66131dad08f046f1537b11f062bc43cf9e36d3"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/6c26cbea9d40/004.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/5d1f1968589f/004.bin",
           "bytes": 25165824,
-          "sha256": "88355c9eda265db5c76ec15376305cbbaa4abd4fbe81e7f717a38f6fb2044f19"
+          "sha256": "f9c6d400652a441fd3ce33a5f42d89d1e449feae709eb3ddbd90741bf726987f"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/6c26cbea9d40/005.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/5d1f1968589f/005.bin",
           "bytes": 25165824,
-          "sha256": "5194e866de12b2636f60511274feb6f4e79486a583de379a11c7f4b4f83a88b2"
+          "sha256": "59410d9a46d5f57a9833a9e9b7e61d20599e1630c8ad4230aff0724275c18de2"
         },
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/6c26cbea9d40/006.bin",
-          "bytes": 20403696,
-          "sha256": "171f8d4fb70e31cd9c817b8277432ffec4a0232eeb8a46dc3d513d62d8e25dc3"
+          "url": "https://tuaotv.com/downloads/release-0.2.155/5d1f1968589f/006.bin",
+          "bytes": 20682416,
+          "sha256": "808fd97042bb8d678744606ba1c17cf871963d0470bb094b0b8c545cc0d0f5c6"
         }
       ]
     },
@@ -411,7 +411,7 @@
       "sha256": "16c8f208753c7aa6e31ed38360e6816cc973c75f7f59178ce326c43093b1baa2",
       "parts": [
         {
-          "url": "https://tuaotv.com/downloads/release-0.2.154/16c8f208753c/000.bin",
+          "url": "https://tuaotv.com/downloads/release-0.2.155/16c8f208753c/000.bin",
           "bytes": 1054343,
           "sha256": "16c8f208753c7aa6e31ed38360e6816cc973c75f7f59178ce326c43093b1baa2"
         }

@@ -108046,6 +108046,3664 @@
       "answer": 3,
       "explanation": "Gradient = change in y ÷ change in x = (14 − 6) ÷ 2 = 4.",
       "published": "2026-11-29"
+    },
+    {
+      "id": "math-v1-4d1fc91a3256f793e192d931",
+      "year": 0,
+      "subject": "math",
+      "topic": "count",
+      "prompt": "At the fruit stall, there are 5 apples. A delivery adds 5 more. How many apples are there now?",
+      "options": [
+        "10",
+        "8",
+        "7",
+        "13"
+      ],
+      "answer": 0,
+      "explanation": "Count the apples or add: 5 + 5 = 10.",
+      "visual": {
+        "alt": "Two rows of apples at a fruit stall, showing 5 plus 5 apples.",
+        "elements": [
+          [
+            "circle",
+            65,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            65,
+            72,
+            72,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            140,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            140,
+            72,
+            147,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            215,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            215,
+            72,
+            222,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            290,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            290,
+            72,
+            297,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            365,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            365,
+            72,
+            372,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            440,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            440,
+            72,
+            447,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            515,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            515,
+            72,
+            522,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            65,
+            180,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            65,
+            162,
+            72,
+            150,
+            "teal"
+          ],
+          [
+            "circle",
+            140,
+            180,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            140,
+            162,
+            147,
+            150,
+            "teal"
+          ],
+          [
+            "circle",
+            215,
+            180,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            215,
+            162,
+            222,
+            150,
+            "teal"
+          ],
+          [
+            "text",
+            30,
+            30,
+            "Fruit stall",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-57a258f457971a0e4fdd4f55",
+      "year": 0,
+      "subject": "math",
+      "topic": "bars",
+      "prompt": "The art cupboard chart shows items counted: Mon 10, Tue 9, Wed 3. What is the largest daily total?",
+      "options": [
+        "12",
+        "10",
+        "13",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Compare the bar heights and labels. The largest total is 10.",
+      "visual": {
+        "alt": "A labelled bar chart at the art cupboard: Mon 10, Tue 9, Wed 3.",
+        "elements": [
+          [
+            "text",
+            75,
+            22,
+            "Art cupboard",
+            16
+          ],
+          [
+            "line",
+            55,
+            220,
+            555,
+            220,
+            "ink"
+          ],
+          [
+            "line",
+            55,
+            35,
+            55,
+            220,
+            "ink"
+          ],
+          [
+            "rect",
+            100,
+            70.0,
+            75,
+            150.0,
+            "blue"
+          ],
+          [
+            "text",
+            120,
+            60.0,
+            "10",
+            18
+          ],
+          [
+            "text",
+            105,
+            250,
+            "Mon",
+            18
+          ],
+          [
+            "rect",
+            255,
+            85.0,
+            75,
+            135.0,
+            "teal"
+          ],
+          [
+            "text",
+            275,
+            75.0,
+            "9",
+            18
+          ],
+          [
+            "text",
+            260,
+            250,
+            "Tue",
+            18
+          ],
+          [
+            "rect",
+            410,
+            175.0,
+            75,
+            45.0,
+            "gold"
+          ],
+          [
+            "text",
+            430,
+            165.0,
+            "3",
+            18
+          ],
+          [
+            "text",
+            415,
+            250,
+            "Wed",
+            18
+          ]
+        ]
+      },
+      "visualPrompt": "Study the chart. What is the largest daily total?",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-9d14740c5ff5e2f0defb094b",
+      "year": 0,
+      "subject": "math",
+      "topic": "count",
+      "prompt": "At the fruit stall, there are 5 apples. A delivery adds 2 more. How many apples are there now?",
+      "options": [
+        "9",
+        "7",
+        "6",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Count the apples or add: 5 + 2 = 7.",
+      "visual": {
+        "alt": "Two rows of apples at a fruit stall, showing 5 plus 2 apples.",
+        "elements": [
+          [
+            "circle",
+            65,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            65,
+            72,
+            72,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            140,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            140,
+            72,
+            147,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            215,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            215,
+            72,
+            222,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            290,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            290,
+            72,
+            297,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            365,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            365,
+            72,
+            372,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            440,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            440,
+            72,
+            447,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            515,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            515,
+            72,
+            522,
+            60,
+            "teal"
+          ],
+          [
+            "text",
+            30,
+            30,
+            "Fruit stall",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-1b13e40a93ac44ae75772a80",
+      "year": 0,
+      "subject": "math",
+      "prompt": "Which number is larger: 8 or 9?",
+      "options": [
+        "10",
+        "9",
+        "12",
+        "11"
+      ],
+      "answer": 1,
+      "explanation": "9 is 1 more than 8, so 9 is larger.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-8ca987b1c9c631a3982a4e1f",
+      "year": 0,
+      "subject": "math",
+      "prompt": "You have 13 shells and take away 5. How many shells are left?",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "11"
+      ],
+      "answer": 1,
+      "explanation": "13 − 5 = 8 shells.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-4fa8614e528e5c2ab9f1fc36",
+      "year": 1,
+      "subject": "math",
+      "topic": "count",
+      "prompt": "At the fruit stall, there are 2 apples. A delivery adds 4 more. How many apples are there now?",
+      "options": [
+        "6",
+        "5",
+        "9",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Count the apples or add: 2 + 4 = 6.",
+      "visual": {
+        "alt": "Two rows of apples at a fruit stall, showing 2 plus 4 apples.",
+        "elements": [
+          [
+            "circle",
+            65,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            65,
+            72,
+            72,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            140,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            140,
+            72,
+            147,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            215,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            215,
+            72,
+            222,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            290,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            290,
+            72,
+            297,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            365,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            365,
+            72,
+            372,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            440,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            440,
+            72,
+            447,
+            60,
+            "teal"
+          ],
+          [
+            "text",
+            30,
+            30,
+            "Fruit stall",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-69f56f642bea70d8d4f55e7a",
+      "year": 1,
+      "subject": "math",
+      "topic": "bars",
+      "prompt": "The pet shelter chart shows items counted: Mon 6, Tue 2, Wed 7. What is the largest daily total?",
+      "options": [
+        "7",
+        "5",
+        "9",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Compare the bar heights and labels. The largest total is 7.",
+      "visual": {
+        "alt": "A labelled bar chart at the pet shelter: Mon 6, Tue 2, Wed 7.",
+        "elements": [
+          [
+            "text",
+            75,
+            22,
+            "Pet shelter",
+            16
+          ],
+          [
+            "line",
+            55,
+            220,
+            555,
+            220,
+            "ink"
+          ],
+          [
+            "line",
+            55,
+            35,
+            55,
+            220,
+            "ink"
+          ],
+          [
+            "rect",
+            100,
+            91.43,
+            75,
+            128.57,
+            "blue"
+          ],
+          [
+            "text",
+            120,
+            81.43,
+            "6",
+            18
+          ],
+          [
+            "text",
+            105,
+            250,
+            "Mon",
+            18
+          ],
+          [
+            "rect",
+            255,
+            177.14,
+            75,
+            42.86,
+            "teal"
+          ],
+          [
+            "text",
+            275,
+            167.14,
+            "2",
+            18
+          ],
+          [
+            "text",
+            260,
+            250,
+            "Tue",
+            18
+          ],
+          [
+            "rect",
+            410,
+            70.0,
+            75,
+            150.0,
+            "gold"
+          ],
+          [
+            "text",
+            430,
+            60.0,
+            "7",
+            18
+          ],
+          [
+            "text",
+            415,
+            250,
+            "Wed",
+            18
+          ]
+        ]
+      },
+      "visualPrompt": "Study the chart. What is the largest daily total?",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-1feb9112d8e3eee142cab7ac",
+      "year": 1,
+      "subject": "math",
+      "topic": "count",
+      "prompt": "At the fruit stall, there are 8 apples. A delivery adds 5 more. How many apples are there now?",
+      "options": [
+        "14",
+        "10",
+        "15",
+        "13"
+      ],
+      "answer": 3,
+      "explanation": "Count the apples or add: 8 + 5 = 13.",
+      "visual": {
+        "alt": "Two rows of apples at a fruit stall, showing 8 plus 5 apples.",
+        "elements": [
+          [
+            "circle",
+            65,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            65,
+            72,
+            72,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            140,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            140,
+            72,
+            147,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            215,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            215,
+            72,
+            222,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            290,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            290,
+            72,
+            297,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            365,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            365,
+            72,
+            372,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            440,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            440,
+            72,
+            447,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            515,
+            90,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            515,
+            72,
+            522,
+            60,
+            "teal"
+          ],
+          [
+            "circle",
+            65,
+            180,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            65,
+            162,
+            72,
+            150,
+            "teal"
+          ],
+          [
+            "circle",
+            140,
+            180,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            140,
+            162,
+            147,
+            150,
+            "teal"
+          ],
+          [
+            "circle",
+            215,
+            180,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            215,
+            162,
+            222,
+            150,
+            "teal"
+          ],
+          [
+            "circle",
+            290,
+            180,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            290,
+            162,
+            297,
+            150,
+            "teal"
+          ],
+          [
+            "circle",
+            365,
+            180,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            365,
+            162,
+            372,
+            150,
+            "teal"
+          ],
+          [
+            "circle",
+            440,
+            180,
+            18,
+            "red"
+          ],
+          [
+            "line",
+            440,
+            162,
+            447,
+            150,
+            "teal"
+          ],
+          [
+            "text",
+            30,
+            30,
+            "Fruit stall",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-696619d8977e385c122b3273",
+      "year": 1,
+      "subject": "math",
+      "prompt": "Three groups contain 18, 9 and 19 objects. How many objects are in the largest group?",
+      "options": [
+        "18",
+        "13",
+        "19",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "Compare the three numbers. The largest number is 19.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-caa1f97ca78c231f77564364",
+      "year": 1,
+      "subject": "math",
+      "prompt": "What is 3 + 6?",
+      "options": [
+        "12",
+        "7",
+        "9",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Add the two amounts: 3 + 6 = 9.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-932593dbad583f0497b0e53a",
+      "year": 2,
+      "subject": "math",
+      "topic": "clock",
+      "prompt": "The swimming lesson starts at 2:15. How many minutes past 2 is this?",
+      "options": [
+        "18",
+        "12",
+        "11",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "Each number on the clock marks 5 minutes. The minute hand shows 15 minutes past the hour.",
+      "visual": {
+        "alt": "An analogue clock showing 2:15.",
+        "elements": [
+          [
+            "circle",
+            300,
+            137,
+            103,
+            "paper"
+          ],
+          [
+            "text",
+            333.0,
+            72.99,
+            "1",
+            16
+          ],
+          [
+            "text",
+            363.01,
+            103.0,
+            "2",
+            16
+          ],
+          [
+            "text",
+            374.0,
+            144.0,
+            "3",
+            16
+          ],
+          [
+            "text",
+            363.01,
+            185.0,
+            "4",
+            16
+          ],
+          [
+            "text",
+            333.0,
+            215.01,
+            "5",
+            16
+          ],
+          [
+            "text",
+            292.0,
+            226.0,
+            "6",
+            16
+          ],
+          [
+            "text",
+            251.0,
+            215.01,
+            "7",
+            16
+          ],
+          [
+            "text",
+            220.99,
+            185.0,
+            "8",
+            16
+          ],
+          [
+            "text",
+            210.0,
+            144.0,
+            "9",
+            16
+          ],
+          [
+            "text",
+            220.99,
+            103.0,
+            "10",
+            16
+          ],
+          [
+            "text",
+            251.0,
+            72.99,
+            "11",
+            16
+          ],
+          [
+            "text",
+            292.0,
+            62.0,
+            "12",
+            16
+          ],
+          [
+            "line",
+            300,
+            137,
+            348.04,
+            117.1,
+            "ink"
+          ],
+          [
+            "line",
+            300,
+            137,
+            373.0,
+            137.0,
+            "blue"
+          ],
+          [
+            "circle",
+            300,
+            137,
+            4,
+            "ink"
+          ]
+        ]
+      },
+      "visualPrompt": "Read the clock. How many minutes past the hour does it show?",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-023ae1cfbf3d7350474ecbde",
+      "year": 2,
+      "subject": "math",
+      "topic": "money",
+      "prompt": "At the school canteen, you have coins worth 10c, 10c, 50c, 50c, 50c. What is their total value in Australian cents?",
+      "options": [
+        "125",
+        "170",
+        "126",
+        "120"
+      ],
+      "answer": 1,
+      "explanation": "Add the coin values: 10 + 10 + 50 + 50 + 50 = 170 cents.",
+      "visual": {
+        "alt": "Australian coin-value counters labelled 10 cents, 10 cents, 50 cents, 50 cents, 50 cents.",
+        "elements": [
+          [
+            "circle",
+            70,
+            130,
+            40,
+            "gold"
+          ],
+          [
+            "text",
+            44,
+            138,
+            "10c",
+            20
+          ],
+          [
+            "circle",
+            175,
+            130,
+            40,
+            "gold"
+          ],
+          [
+            "text",
+            149,
+            138,
+            "10c",
+            20
+          ],
+          [
+            "circle",
+            280,
+            130,
+            40,
+            "gold"
+          ],
+          [
+            "text",
+            254,
+            138,
+            "50c",
+            20
+          ],
+          [
+            "circle",
+            385,
+            130,
+            40,
+            "gold"
+          ],
+          [
+            "text",
+            359,
+            138,
+            "50c",
+            20
+          ],
+          [
+            "circle",
+            490,
+            130,
+            40,
+            "gold"
+          ],
+          [
+            "text",
+            464,
+            138,
+            "50c",
+            20
+          ]
+        ]
+      },
+      "visualPrompt": "What is the total value of these coins, in Australian cents?",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-55b18d3ae9d62fcc2825de44",
+      "year": 2,
+      "subject": "math",
+      "topic": "bars",
+      "prompt": "The art cupboard chart shows items counted: Mon 8, Tue 7, Wed 4. What is the largest daily total?",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Compare the bar heights and labels. The largest total is 8.",
+      "visual": {
+        "alt": "A labelled bar chart at the art cupboard: Mon 8, Tue 7, Wed 4.",
+        "elements": [
+          [
+            "text",
+            75,
+            22,
+            "Art cupboard",
+            16
+          ],
+          [
+            "line",
+            55,
+            220,
+            555,
+            220,
+            "ink"
+          ],
+          [
+            "line",
+            55,
+            35,
+            55,
+            220,
+            "ink"
+          ],
+          [
+            "rect",
+            100,
+            70.0,
+            75,
+            150.0,
+            "blue"
+          ],
+          [
+            "text",
+            120,
+            60.0,
+            "8",
+            18
+          ],
+          [
+            "text",
+            105,
+            250,
+            "Mon",
+            18
+          ],
+          [
+            "rect",
+            255,
+            88.75,
+            75,
+            131.25,
+            "teal"
+          ],
+          [
+            "text",
+            275,
+            78.75,
+            "7",
+            18
+          ],
+          [
+            "text",
+            260,
+            250,
+            "Tue",
+            18
+          ],
+          [
+            "rect",
+            410,
+            145.0,
+            75,
+            75.0,
+            "gold"
+          ],
+          [
+            "text",
+            430,
+            135.0,
+            "4",
+            18
+          ],
+          [
+            "text",
+            415,
+            250,
+            "Wed",
+            18
+          ]
+        ]
+      },
+      "visualPrompt": "Study the chart. What is the largest daily total?",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-b63681be26b8e161e9d0a73f",
+      "year": 2,
+      "subject": "math",
+      "prompt": "What comes next: 20, 22, 24, ___?",
+      "options": [
+        "33",
+        "26",
+        "18",
+        "28"
+      ],
+      "answer": 1,
+      "explanation": "The pattern increases by 2. Add 2 again to get 26.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-113b49d6e43452af49a2fd66",
+      "year": 2,
+      "subject": "math",
+      "prompt": "Three groups contain 5, 64 and 56 objects. How many objects are in the largest group?",
+      "options": [
+        "56",
+        "72",
+        "80",
+        "64"
+      ],
+      "answer": 3,
+      "explanation": "Compare the three numbers. The largest number is 64.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-0424acbd6de91a6824e05828",
+      "year": 3,
+      "subject": "math",
+      "topic": "array",
+      "prompt": "The school garden has 4 rows of seedlings, with 5 seedlings in each row. How many seedlings are there altogether?",
+      "options": [
+        "18",
+        "26",
+        "20",
+        "21"
+      ],
+      "answer": 2,
+      "explanation": "Equal rows can be multiplied: 4 × 5 = 20 seedlings.",
+      "visual": {
+        "alt": "A garden array with 4 rows and 5 seedlings per row.",
+        "elements": [
+          [
+            "circle",
+            65,
+            40,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            125,
+            40,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            185,
+            40,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            245,
+            40,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            305,
+            40,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            65,
+            78,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            125,
+            78,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            185,
+            78,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            245,
+            78,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            305,
+            78,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            65,
+            116,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            125,
+            116,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            185,
+            116,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            245,
+            116,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            305,
+            116,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            65,
+            154,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            125,
+            154,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            185,
+            154,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            245,
+            154,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            305,
+            154,
+            12,
+            "teal"
+          ]
+        ]
+      },
+      "visualPrompt": "Count the equal rows of seedlings. How many seedlings are there altogether?",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-02c7fc215684a81263bf60e1",
+      "year": 3,
+      "subject": "math",
+      "topic": "fraction",
+      "prompt": "A garden bed has 24 seedlings. 1/8 are herbs, shown by the green equal parts. How many seedlings are herbs?",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "One equal part has 24 ÷ 8 = 3 seedlings. Take 1 parts: 3 × 1 = 3.",
+      "visual": {
+        "alt": "A bar divided into 8 equal parts, with 1 shaded green. The whole represents 24 seedlings.",
+        "elements": [
+          [
+            "rect",
+            40.0,
+            80,
+            62.0,
+            80,
+            "teal"
+          ],
+          [
+            "rect",
+            105.0,
+            80,
+            62.0,
+            80,
+            "muted"
+          ],
+          [
+            "rect",
+            170.0,
+            80,
+            62.0,
+            80,
+            "muted"
+          ],
+          [
+            "rect",
+            235.0,
+            80,
+            62.0,
+            80,
+            "muted"
+          ],
+          [
+            "rect",
+            300.0,
+            80,
+            62.0,
+            80,
+            "muted"
+          ],
+          [
+            "rect",
+            365.0,
+            80,
+            62.0,
+            80,
+            "muted"
+          ],
+          [
+            "rect",
+            430.0,
+            80,
+            62.0,
+            80,
+            "muted"
+          ],
+          [
+            "rect",
+            495.0,
+            80,
+            62.0,
+            80,
+            "muted"
+          ],
+          [
+            "text",
+            50,
+            210,
+            "Total: 24 seedlings",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-e258d93152aa29e1baee28c3",
+      "year": 3,
+      "subject": "math",
+      "topic": "clock",
+      "prompt": "The library visit starts at 9:30 and ends at 10:15, later the same day. How long is the visit, in minutes?",
+      "options": [
+        "52",
+        "45",
+        "33",
+        "48"
+      ],
+      "answer": 1,
+      "explanation": "Count forward from the start to the finish: 45 minutes.",
+      "visual": {
+        "alt": "An analogue clock showing 9:30.",
+        "elements": [
+          [
+            "circle",
+            300,
+            137,
+            103,
+            "paper"
+          ],
+          [
+            "text",
+            333.0,
+            72.99,
+            "1",
+            16
+          ],
+          [
+            "text",
+            363.01,
+            103.0,
+            "2",
+            16
+          ],
+          [
+            "text",
+            374.0,
+            144.0,
+            "3",
+            16
+          ],
+          [
+            "text",
+            363.01,
+            185.0,
+            "4",
+            16
+          ],
+          [
+            "text",
+            333.0,
+            215.01,
+            "5",
+            16
+          ],
+          [
+            "text",
+            292.0,
+            226.0,
+            "6",
+            16
+          ],
+          [
+            "text",
+            251.0,
+            215.01,
+            "7",
+            16
+          ],
+          [
+            "text",
+            220.99,
+            185.0,
+            "8",
+            16
+          ],
+          [
+            "text",
+            210.0,
+            144.0,
+            "9",
+            16
+          ],
+          [
+            "text",
+            220.99,
+            103.0,
+            "10",
+            16
+          ],
+          [
+            "text",
+            251.0,
+            72.99,
+            "11",
+            16
+          ],
+          [
+            "text",
+            292.0,
+            62.0,
+            "12",
+            16
+          ],
+          [
+            "line",
+            300,
+            137,
+            249.77,
+            123.54,
+            "ink"
+          ],
+          [
+            "line",
+            300,
+            137,
+            300.0,
+            210.0,
+            "blue"
+          ],
+          [
+            "circle",
+            300,
+            137,
+            4,
+            "ink"
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-03fc35aa5d76843f1e01e777",
+      "year": 3,
+      "subject": "math",
+      "prompt": "What is 108 ÷ 9?",
+      "options": [
+        "11",
+        "13",
+        "12",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "Since 12 × 9 = 108, the quotient is 12.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-f7d05872f5e53a4fe75545ec",
+      "year": 3,
+      "subject": "math",
+      "prompt": "What is 30 ÷ 5?",
+      "options": [
+        "9",
+        "6",
+        "8",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Since 6 × 5 = 30, the quotient is 6.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-233da69c5b7182130ad540c9",
+      "year": 4,
+      "subject": "math",
+      "topic": "rectangle",
+      "prompt": "A rectangular veggie garden is 2 m long and 3 m wide. What is its area in square metres?",
+      "options": [
+        "9",
+        "7",
+        "6",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Area = length × width = 2 × 3 = 6 m².",
+      "visual": {
+        "alt": "A labelled garden rectangle.",
+        "elements": [
+          [
+            "rect",
+            160,
+            65,
+            280,
+            140,
+            "teal"
+          ],
+          [
+            "text",
+            235,
+            45,
+            "2 m",
+            20
+          ],
+          [
+            "text",
+            455,
+            145,
+            "3 m",
+            20
+          ],
+          [
+            "text",
+            25,
+            265,
+            "Diagram not to scale",
+            14
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-5d86116d11f84538ffff85c0",
+      "year": 4,
+      "subject": "math",
+      "topic": "fraction",
+      "prompt": "A garden bed has 32 seedlings. 1/4 are herbs, shown by the green equal parts. How many seedlings are herbs?",
+      "options": [
+        "11",
+        "5",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "One equal part has 32 ÷ 4 = 8 seedlings. Take 1 parts: 8 × 1 = 8.",
+      "visual": {
+        "alt": "A bar divided into 4 equal parts, with 1 shaded green. The whole represents 32 seedlings.",
+        "elements": [
+          [
+            "rect",
+            40.0,
+            80,
+            127.0,
+            80,
+            "teal"
+          ],
+          [
+            "rect",
+            170.0,
+            80,
+            127.0,
+            80,
+            "muted"
+          ],
+          [
+            "rect",
+            300.0,
+            80,
+            127.0,
+            80,
+            "muted"
+          ],
+          [
+            "rect",
+            430.0,
+            80,
+            127.0,
+            80,
+            "muted"
+          ],
+          [
+            "text",
+            50,
+            210,
+            "Total: 32 seedlings",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-95d00fa31620471f48d8531f",
+      "year": 4,
+      "subject": "math",
+      "topic": "bars",
+      "prompt": "The fruit stall chart shows items counted: Mon 8, Tue 25, Wed 21. What is the difference between the largest and smallest daily totals?",
+      "options": [
+        "20",
+        "13",
+        "17",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the smallest total from the largest: 25 − 8 = 17.",
+      "visual": {
+        "alt": "A labelled bar chart at the fruit stall: Mon 8, Tue 25, Wed 21.",
+        "elements": [
+          [
+            "text",
+            75,
+            22,
+            "Fruit stall",
+            16
+          ],
+          [
+            "line",
+            55,
+            220,
+            555,
+            220,
+            "ink"
+          ],
+          [
+            "line",
+            55,
+            35,
+            55,
+            220,
+            "ink"
+          ],
+          [
+            "rect",
+            100,
+            172.0,
+            75,
+            48.0,
+            "blue"
+          ],
+          [
+            "text",
+            120,
+            162.0,
+            "8",
+            18
+          ],
+          [
+            "text",
+            105,
+            250,
+            "Mon",
+            18
+          ],
+          [
+            "rect",
+            255,
+            70.0,
+            75,
+            150.0,
+            "teal"
+          ],
+          [
+            "text",
+            275,
+            60.0,
+            "25",
+            18
+          ],
+          [
+            "text",
+            260,
+            250,
+            "Tue",
+            18
+          ],
+          [
+            "rect",
+            410,
+            94.0,
+            75,
+            126.0,
+            "gold"
+          ],
+          [
+            "text",
+            430,
+            84.0,
+            "21",
+            18
+          ],
+          [
+            "text",
+            415,
+            250,
+            "Wed",
+            18
+          ]
+        ]
+      },
+      "visualPrompt": "Study the chart. What is the difference between the largest and smallest daily totals?",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-cea30a78d626a503beb87ab8",
+      "year": 4,
+      "subject": "math",
+      "prompt": "A rectangle is 3 cm long and 3 cm wide. What is its perimeter in centimetres?",
+      "options": [
+        "14",
+        "10",
+        "12",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "Perimeter = 2 × (length + width) = 2 × (3 + 3) = 12 cm.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-23e81a55bfd524bbbc75c31f",
+      "year": 4,
+      "subject": "math",
+      "prompt": "What is three eighths of 24?",
+      "options": [
+        "8",
+        "11",
+        "9",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Divide by 8, then multiply by 3: 24 ÷ 8 × 3 = 9.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-40053957d1d8fe5be2a5e7b9",
+      "year": 5,
+      "subject": "math",
+      "topic": "rectangle",
+      "prompt": "A rectangular veggie garden is 5 m long and 4 m wide. What is its area in square metres?",
+      "options": [
+        "22",
+        "20",
+        "17",
+        "19"
+      ],
+      "answer": 1,
+      "explanation": "Area = length × width = 5 × 4 = 20 m².",
+      "visual": {
+        "alt": "A labelled garden rectangle.",
+        "elements": [
+          [
+            "rect",
+            160,
+            65,
+            280,
+            140,
+            "teal"
+          ],
+          [
+            "text",
+            235,
+            45,
+            "5 m",
+            20
+          ],
+          [
+            "text",
+            455,
+            145,
+            "4 m",
+            20
+          ],
+          [
+            "text",
+            25,
+            265,
+            "Diagram not to scale",
+            14
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-ccb4a9899420965b442486bb",
+      "year": 5,
+      "subject": "math",
+      "topic": "fraction",
+      "prompt": "A garden bed has 100 seedlings. 6/10 are herbs, shown by the green equal parts. How many seedlings are herbs?",
+      "options": [
+        "60",
+        "62",
+        "71",
+        "43"
+      ],
+      "answer": 0,
+      "explanation": "One equal part has 100 ÷ 10 = 10 seedlings. Take 6 parts: 10 × 6 = 60.",
+      "visual": {
+        "alt": "A bar divided into 10 equal parts, with 6 shaded green. The whole represents 100 seedlings.",
+        "elements": [
+          [
+            "rect",
+            40.0,
+            80,
+            49.0,
+            80,
+            "teal"
+          ],
+          [
+            "rect",
+            92.0,
+            80,
+            49.0,
+            80,
+            "teal"
+          ],
+          [
+            "rect",
+            144.0,
+            80,
+            49.0,
+            80,
+            "teal"
+          ],
+          [
+            "rect",
+            196.0,
+            80,
+            49.0,
+            80,
+            "teal"
+          ],
+          [
+            "rect",
+            248.0,
+            80,
+            49.0,
+            80,
+            "teal"
+          ],
+          [
+            "rect",
+            300.0,
+            80,
+            49.0,
+            80,
+            "teal"
+          ],
+          [
+            "rect",
+            352.0,
+            80,
+            49.0,
+            80,
+            "muted"
+          ],
+          [
+            "rect",
+            404.0,
+            80,
+            49.0,
+            80,
+            "muted"
+          ],
+          [
+            "rect",
+            456.0,
+            80,
+            49.0,
+            80,
+            "muted"
+          ],
+          [
+            "rect",
+            508.0,
+            80,
+            49.0,
+            80,
+            "muted"
+          ],
+          [
+            "text",
+            50,
+            210,
+            "Total: 100 seedlings",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-464b2d100a6748e882782d25",
+      "year": 5,
+      "subject": "math",
+      "topic": "bars",
+      "prompt": "The recycling station chart shows items counted: Mon 24, Tue 2, Wed 16. What is the mean number per day?",
+      "options": [
+        "13",
+        "14",
+        "11",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Mean = sum ÷ 3 = 42 ÷ 3 = 14.",
+      "visual": {
+        "alt": "A labelled bar chart at the recycling station: Mon 24, Tue 2, Wed 16.",
+        "elements": [
+          [
+            "text",
+            75,
+            22,
+            "Recycling station",
+            16
+          ],
+          [
+            "line",
+            55,
+            220,
+            555,
+            220,
+            "ink"
+          ],
+          [
+            "line",
+            55,
+            35,
+            55,
+            220,
+            "ink"
+          ],
+          [
+            "rect",
+            100,
+            70.0,
+            75,
+            150.0,
+            "blue"
+          ],
+          [
+            "text",
+            120,
+            60.0,
+            "24",
+            18
+          ],
+          [
+            "text",
+            105,
+            250,
+            "Mon",
+            18
+          ],
+          [
+            "rect",
+            255,
+            207.5,
+            75,
+            12.5,
+            "teal"
+          ],
+          [
+            "text",
+            275,
+            197.5,
+            "2",
+            18
+          ],
+          [
+            "text",
+            260,
+            250,
+            "Tue",
+            18
+          ],
+          [
+            "rect",
+            410,
+            120.0,
+            75,
+            100.0,
+            "gold"
+          ],
+          [
+            "text",
+            430,
+            110.0,
+            "16",
+            18
+          ],
+          [
+            "text",
+            415,
+            250,
+            "Wed",
+            18
+          ]
+        ]
+      },
+      "visualPrompt": "Study the chart. What is the mean number per day?",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-6c2e49f36beb80a941045872",
+      "year": 5,
+      "subject": "math",
+      "prompt": "A rectangular prism is 2 cm long, 9 cm wide and 2 cm high. What is its volume in cubic centimetres?",
+      "options": [
+        "44",
+        "27",
+        "29",
+        "36"
+      ],
+      "answer": 3,
+      "explanation": "Volume = length × width × height = 2 × 9 × 2 = 36 cm³.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-c4a64c86b31bed27349951fc",
+      "year": 5,
+      "subject": "math",
+      "prompt": "What is the mean of 142, 159 and 95?",
+      "options": [
+        "109",
+        "136",
+        "132",
+        "175"
+      ],
+      "answer": 2,
+      "explanation": "Add the values, then divide by 3: 396 ÷ 3 = 132.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-ce33db022cb039f5e7c9ff4b",
+      "year": 6,
+      "subject": "math",
+      "topic": "triangle",
+      "prompt": "A right-triangular garden has base 10 m and perpendicular height 6 m. What is its area in square metres?",
+      "options": [
+        "25",
+        "40",
+        "31",
+        "30"
+      ],
+      "answer": 3,
+      "explanation": "Area = base × height ÷ 2 = 10 × 6 ÷ 2 = 30 m².",
+      "visual": {
+        "alt": "A right triangle with perpendicular sides and the known measurements labelled.",
+        "elements": [
+          [
+            "line",
+            140,
+            220,
+            460,
+            220,
+            "blue"
+          ],
+          [
+            "line",
+            140,
+            220,
+            140,
+            55,
+            "blue"
+          ],
+          [
+            "line",
+            140,
+            55,
+            460,
+            220,
+            "blue"
+          ],
+          [
+            "line",
+            140,
+            205,
+            155,
+            205,
+            "ink"
+          ],
+          [
+            "line",
+            155,
+            205,
+            155,
+            220,
+            "ink"
+          ],
+          [
+            "text",
+            60,
+            140,
+            "6 m",
+            20
+          ],
+          [
+            "text",
+            240,
+            250,
+            "10 m",
+            20
+          ],
+          [
+            "text",
+            25,
+            28,
+            "Diagram not to scale",
+            14
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-693a7e58d036db6b51bd5b27",
+      "year": 6,
+      "subject": "math",
+      "topic": "fraction",
+      "prompt": "A garden bed has 28 seedlings. 3/4 are herbs, shown by the green equal parts. How many seedlings are herbs?",
+      "options": [
+        "26",
+        "16",
+        "21",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "One equal part has 28 ÷ 4 = 7 seedlings. Take 3 parts: 7 × 3 = 21.",
+      "visual": {
+        "alt": "A bar divided into 4 equal parts, with 3 shaded green. The whole represents 28 seedlings.",
+        "elements": [
+          [
+            "rect",
+            40.0,
+            80,
+            127.0,
+            80,
+            "teal"
+          ],
+          [
+            "rect",
+            170.0,
+            80,
+            127.0,
+            80,
+            "teal"
+          ],
+          [
+            "rect",
+            300.0,
+            80,
+            127.0,
+            80,
+            "teal"
+          ],
+          [
+            "rect",
+            430.0,
+            80,
+            127.0,
+            80,
+            "muted"
+          ],
+          [
+            "text",
+            50,
+            210,
+            "Total: 28 seedlings",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-62289d81ec3ba7b56227c3cc",
+      "year": 6,
+      "subject": "math",
+      "topic": "bars",
+      "prompt": "The class library chart shows items counted: Mon 15, Tue 25, Wed 8. What is the median daily total?",
+      "options": [
+        "19",
+        "15",
+        "12",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "In order the totals are [8, 15, 25]. The middle value is 15.",
+      "visual": {
+        "alt": "A labelled bar chart at the class library: Mon 15, Tue 25, Wed 8.",
+        "elements": [
+          [
+            "text",
+            75,
+            22,
+            "Class library",
+            16
+          ],
+          [
+            "line",
+            55,
+            220,
+            555,
+            220,
+            "ink"
+          ],
+          [
+            "line",
+            55,
+            35,
+            55,
+            220,
+            "ink"
+          ],
+          [
+            "rect",
+            100,
+            130.0,
+            75,
+            90.0,
+            "blue"
+          ],
+          [
+            "text",
+            120,
+            120.0,
+            "15",
+            18
+          ],
+          [
+            "text",
+            105,
+            250,
+            "Mon",
+            18
+          ],
+          [
+            "rect",
+            255,
+            70.0,
+            75,
+            150.0,
+            "teal"
+          ],
+          [
+            "text",
+            275,
+            60.0,
+            "25",
+            18
+          ],
+          [
+            "text",
+            260,
+            250,
+            "Tue",
+            18
+          ],
+          [
+            "rect",
+            410,
+            172.0,
+            75,
+            48.0,
+            "gold"
+          ],
+          [
+            "text",
+            430,
+            162.0,
+            "8",
+            18
+          ],
+          [
+            "text",
+            415,
+            250,
+            "Wed",
+            18
+          ]
+        ]
+      },
+      "visualPrompt": "Study the chart. What is the median daily total?",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-4db383d89377415adb151298",
+      "year": 6,
+      "subject": "math",
+      "prompt": "The temperature is −4°C. It rises by 11°C. What is the new temperature in degrees Celsius?",
+      "options": [
+        "7",
+        "9",
+        "6",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "−4 + 11 = 7°C.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-d11ca45ec51211d05795b1c9",
+      "year": 6,
+      "subject": "math",
+      "prompt": "A bag contains 8 red balls and 4 blue balls. If each individual ball is equally likely to be drawn, how many individual ball outcomes are possible?",
+      "options": [
+        "14",
+        "10",
+        "15",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Each ball is one possible outcome: 8 + 4 = 12.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-571a04b770537b8b6778aa21",
+      "year": 7,
+      "subject": "math",
+      "topic": "ratio",
+      "prompt": "A sports-day drink uses juice and water in the ratio 1:8. For 4 litres of juice, how many litres of water are needed?",
+      "options": [
+        "32",
+        "36",
+        "23",
+        "40"
+      ],
+      "answer": 0,
+      "explanation": "Each litre of juice needs 8 litres of water: 4 × 8 = 32 litres.",
+      "visual": {
+        "alt": "One yellow juice container for every 8 blue water containers.",
+        "elements": [
+          [
+            "text",
+            30,
+            35,
+            "Sports-day drink mix",
+            20
+          ],
+          [
+            "rect",
+            45,
+            80,
+            40,
+            110,
+            "gold"
+          ],
+          [
+            "rect",
+            103,
+            80,
+            40,
+            110,
+            "blue"
+          ],
+          [
+            "rect",
+            161,
+            80,
+            40,
+            110,
+            "blue"
+          ],
+          [
+            "rect",
+            219,
+            80,
+            40,
+            110,
+            "blue"
+          ],
+          [
+            "rect",
+            277,
+            80,
+            40,
+            110,
+            "blue"
+          ],
+          [
+            "rect",
+            335,
+            80,
+            40,
+            110,
+            "blue"
+          ],
+          [
+            "rect",
+            393,
+            80,
+            40,
+            110,
+            "blue"
+          ],
+          [
+            "rect",
+            451,
+            80,
+            40,
+            110,
+            "blue"
+          ],
+          [
+            "rect",
+            509,
+            80,
+            40,
+            110,
+            "blue"
+          ],
+          [
+            "text",
+            40,
+            240,
+            "Juice : water = 1 : 8",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-0580b63ea7b2b009b2e9139b",
+      "year": 7,
+      "subject": "math",
+      "topic": "bars",
+      "prompt": "The art cupboard chart shows items counted: Mon 22, Tue 19, Wed 29. What is the difference between the largest and smallest daily totals?",
+      "options": [
+        "9",
+        "13",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the smallest total from the largest: 29 − 19 = 10.",
+      "visual": {
+        "alt": "A labelled bar chart at the art cupboard: Mon 22, Tue 19, Wed 29.",
+        "elements": [
+          [
+            "text",
+            75,
+            22,
+            "Art cupboard",
+            16
+          ],
+          [
+            "line",
+            55,
+            220,
+            555,
+            220,
+            "ink"
+          ],
+          [
+            "line",
+            55,
+            35,
+            55,
+            220,
+            "ink"
+          ],
+          [
+            "rect",
+            100,
+            106.21,
+            75,
+            113.79,
+            "blue"
+          ],
+          [
+            "text",
+            120,
+            96.21,
+            "22",
+            18
+          ],
+          [
+            "text",
+            105,
+            250,
+            "Mon",
+            18
+          ],
+          [
+            "rect",
+            255,
+            121.72,
+            75,
+            98.28,
+            "teal"
+          ],
+          [
+            "text",
+            275,
+            111.72,
+            "19",
+            18
+          ],
+          [
+            "text",
+            260,
+            250,
+            "Tue",
+            18
+          ],
+          [
+            "rect",
+            410,
+            70.0,
+            75,
+            150.0,
+            "gold"
+          ],
+          [
+            "text",
+            430,
+            60.0,
+            "29",
+            18
+          ],
+          [
+            "text",
+            415,
+            250,
+            "Wed",
+            18
+          ]
+        ]
+      },
+      "visualPrompt": "Study the chart. What is the difference between the largest and smallest daily totals?",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-c1c86cf8f69ca9d9901124ce",
+      "year": 7,
+      "subject": "math",
+      "topic": "map",
+      "prompt": "A map shows school and a museum 5 cm apart. The scale is 1 cm to 4 km. What real distance does this represent, in kilometres?",
+      "options": [
+        "21",
+        "20",
+        "23",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "Multiply map distance by the scale: 5 × 4 = 20 km.",
+      "visual": {
+        "alt": "A school-to-museum route with its distance and map scale.",
+        "elements": [
+          [
+            "line",
+            80,
+            145,
+            515,
+            145,
+            "blue"
+          ],
+          [
+            "circle",
+            80,
+            145,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            515,
+            145,
+            12,
+            "gold"
+          ],
+          [
+            "text",
+            50,
+            110,
+            "School",
+            20
+          ],
+          [
+            "text",
+            445,
+            110,
+            "Museum",
+            20
+          ],
+          [
+            "text",
+            220,
+            85,
+            "5 cm on map",
+            20
+          ],
+          [
+            "text",
+            180,
+            205,
+            "1 cm = 4 km",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-b70c4ac1954c1662ce8e2da0",
+      "year": 7,
+      "subject": "math",
+      "prompt": "Juice and water are mixed in the ratio 1:4. How many litres of water are needed for 10 litres of juice?",
+      "options": [
+        "33",
+        "37",
+        "34",
+        "40"
+      ],
+      "answer": 3,
+      "explanation": "The water amount is 4 times the juice amount: 10 × 4 = 40 litres.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-5788010c06740dd73b0a1b54",
+      "year": 7,
+      "subject": "math",
+      "prompt": "Two angles of a triangle are 15° and 45°. What is the third angle, in degrees?",
+      "options": [
+        "146",
+        "112",
+        "91",
+        "120"
+      ],
+      "answer": 3,
+      "explanation": "Triangle angles add to 180°: 180 − 15 − 45 = 120°.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-d5a22b3a68e34b84f6e0565f",
+      "year": 8,
+      "subject": "math",
+      "topic": "speed",
+      "prompt": "A bus travels 180 km from school to a museum in 6 hours. What is its average speed in km/h?",
+      "options": [
+        "38",
+        "30",
+        "24",
+        "23"
+      ],
+      "answer": 1,
+      "explanation": "Average speed = distance ÷ time = 180 ÷ 6 = 30 km/h.",
+      "visual": {
+        "alt": "A school-to-museum route with its distance and travel time.",
+        "elements": [
+          [
+            "line",
+            80,
+            145,
+            515,
+            145,
+            "blue"
+          ],
+          [
+            "circle",
+            80,
+            145,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            515,
+            145,
+            12,
+            "gold"
+          ],
+          [
+            "text",
+            50,
+            110,
+            "School",
+            20
+          ],
+          [
+            "text",
+            445,
+            110,
+            "Museum",
+            20
+          ],
+          [
+            "text",
+            220,
+            85,
+            "180 km",
+            20
+          ],
+          [
+            "text",
+            180,
+            205,
+            "6 hours",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-c0c86794f788c46b60ba9d3c",
+      "year": 8,
+      "subject": "math",
+      "topic": "equation",
+      "prompt": "3 equal boxes each hold x tokens, with 8 extra tokens. There are 32 tokens altogether. What is x?",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "11"
+      ],
+      "answer": 2,
+      "explanation": "Remove the extras, then divide equally: (32 − 8) ÷ 3 = 8.",
+      "visual": {
+        "alt": "3 equal boxes labelled x with 8 extra tokens and a total of 32.",
+        "elements": [
+          [
+            "rect",
+            35,
+            65,
+            48,
+            48,
+            "blue"
+          ],
+          [
+            "text",
+            48,
+            98,
+            "x",
+            20
+          ],
+          [
+            "rect",
+            95,
+            65,
+            48,
+            48,
+            "blue"
+          ],
+          [
+            "text",
+            108,
+            98,
+            "x",
+            20
+          ],
+          [
+            "rect",
+            155,
+            65,
+            48,
+            48,
+            "blue"
+          ],
+          [
+            "text",
+            168,
+            98,
+            "x",
+            20
+          ],
+          [
+            "text",
+            40,
+            170,
+            "+ 8",
+            20
+          ],
+          [
+            "text",
+            300,
+            230,
+            "Total: 32 tokens",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-c4c4131c1e06b6d0c6432ff3",
+      "year": 8,
+      "subject": "math",
+      "topic": "money",
+      "prompt": "A school bag is marked A$60, with 30% off. What is the sale price in Australian dollars?",
+      "options": [
+        "30",
+        "42",
+        "40",
+        "29"
+      ],
+      "answer": 1,
+      "explanation": "Pay 70% of A$60: 60 × 70/100 = A$42.",
+      "visual": {
+        "alt": "A school-shop price tag and discount notice.",
+        "elements": [
+          [
+            "rect",
+            75,
+            60,
+            180,
+            130,
+            "teal"
+          ],
+          [
+            "text",
+            95,
+            110,
+            "School shop",
+            20
+          ],
+          [
+            "text",
+            100,
+            155,
+            "A$60",
+            20
+          ],
+          [
+            "text",
+            335,
+            120,
+            "30% off",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-3a64b64ab4bd0a79d7b62339",
+      "year": 8,
+      "subject": "math",
+      "prompt": "A$400 increases by 8%. What is the new amount, in Australian dollars?",
+      "options": [
+        "506",
+        "509",
+        "443",
+        "432"
+      ],
+      "answer": 3,
+      "explanation": "New amount = 400 × (1 + 8/100) = A$432.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-2fdf2cce7f3f7b7751ffbab1",
+      "year": 8,
+      "subject": "math",
+      "prompt": "Solve for x: 5x + 4 = 24.",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Subtract 4 from both sides, then divide by 5: x = 4.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-91edd8592e8bc555aa9e2478",
+      "year": 9,
+      "subject": "math",
+      "topic": "line",
+      "prompt": "A straight-line graph passes through A(4, 7) and B(6, 11). What is its gradient?",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Gradient = change in y ÷ change in x = (11 − 7) ÷ (6 − 4) = 2.",
+      "visual": {
+        "alt": "A schematic straight line joining labelled points A(4, 7) and B(6, 11); use coordinates, not drawn lengths.",
+        "elements": [
+          [
+            "line",
+            75,
+            225,
+            555,
+            225,
+            "ink"
+          ],
+          [
+            "line",
+            75,
+            225,
+            75,
+            30,
+            "ink"
+          ],
+          [
+            "line",
+            140,
+            185,
+            470,
+            75,
+            "blue"
+          ],
+          [
+            "circle",
+            140,
+            185,
+            6,
+            "teal"
+          ],
+          [
+            "circle",
+            470,
+            75,
+            6,
+            "teal"
+          ],
+          [
+            "text",
+            95,
+            225,
+            "A (4, 7)",
+            18
+          ],
+          [
+            "text",
+            365,
+            50,
+            "B (6, 11)",
+            18
+          ],
+          [
+            "text",
+            25,
+            20,
+            "x-y graph · schematic, use labelled coordinates",
+            16
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-5f4fbaa1074ca082aaf3b4b4",
+      "year": 9,
+      "subject": "math",
+      "topic": "speed",
+      "prompt": "A bus travels 120 km from school to a museum in 3 hours. What is its average speed in km/h?",
+      "options": [
+        "40",
+        "36",
+        "49",
+        "31"
+      ],
+      "answer": 0,
+      "explanation": "Average speed = distance ÷ time = 120 ÷ 3 = 40 km/h.",
+      "visual": {
+        "alt": "A school-to-museum route with its distance and travel time.",
+        "elements": [
+          [
+            "line",
+            80,
+            145,
+            515,
+            145,
+            "blue"
+          ],
+          [
+            "circle",
+            80,
+            145,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            515,
+            145,
+            12,
+            "gold"
+          ],
+          [
+            "text",
+            50,
+            110,
+            "School",
+            20
+          ],
+          [
+            "text",
+            445,
+            110,
+            "Museum",
+            20
+          ],
+          [
+            "text",
+            220,
+            85,
+            "120 km",
+            20
+          ],
+          [
+            "text",
+            180,
+            205,
+            "3 hours",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-f8a31cb2cb5d07b429ac3faa",
+      "year": 9,
+      "subject": "math",
+      "topic": "bars",
+      "prompt": "The recycling station chart shows items counted: Mon 3, Tue 14, Wed 26. What is the difference between the largest and smallest daily totals?",
+      "options": [
+        "23",
+        "25",
+        "24",
+        "17"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the smallest total from the largest: 26 − 3 = 23.",
+      "visual": {
+        "alt": "A labelled bar chart at the recycling station: Mon 3, Tue 14, Wed 26.",
+        "elements": [
+          [
+            "text",
+            75,
+            22,
+            "Recycling station",
+            16
+          ],
+          [
+            "line",
+            55,
+            220,
+            555,
+            220,
+            "ink"
+          ],
+          [
+            "line",
+            55,
+            35,
+            55,
+            220,
+            "ink"
+          ],
+          [
+            "rect",
+            100,
+            202.69,
+            75,
+            17.31,
+            "blue"
+          ],
+          [
+            "text",
+            120,
+            192.69,
+            "3",
+            18
+          ],
+          [
+            "text",
+            105,
+            250,
+            "Mon",
+            18
+          ],
+          [
+            "rect",
+            255,
+            139.23000000000002,
+            75,
+            80.77,
+            "teal"
+          ],
+          [
+            "text",
+            275,
+            129.23000000000002,
+            "14",
+            18
+          ],
+          [
+            "text",
+            260,
+            250,
+            "Tue",
+            18
+          ],
+          [
+            "rect",
+            410,
+            70.0,
+            75,
+            150.0,
+            "gold"
+          ],
+          [
+            "text",
+            430,
+            60.0,
+            "26",
+            18
+          ],
+          [
+            "text",
+            415,
+            250,
+            "Wed",
+            18
+          ]
+        ]
+      },
+      "visualPrompt": "Study the chart. What is the difference between the largest and smallest daily totals?",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-3c05a03f3525f87b7be2c047",
+      "year": 9,
+      "subject": "math",
+      "prompt": "A straight line passes through (32, 37) and (37, -58). What is its gradient?",
+      "options": [
+        "-19",
+        "-20",
+        "-21",
+        "-13"
+      ],
+      "answer": 0,
+      "explanation": "Gradient = change in y ÷ change in x = (-58 − 37) ÷ (37 − 32) = -19.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-e470fafb12371799f4d4ec49",
+      "year": 9,
+      "subject": "math",
+      "prompt": "Write 11 × 10³ as an ordinary number.",
+      "options": [
+        "13548",
+        "11000",
+        "9598",
+        "13341"
+      ],
+      "answer": 1,
+      "explanation": "10³ = 1000, so 11 × 1000 = 11000.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-54a1aabba49e35b6dd257934",
+      "year": 10,
+      "subject": "math",
+      "topic": "line",
+      "prompt": "A straight-line graph passes through A(4, 2) and B(7, -10). What is its gradient?",
+      "options": [
+        "-2",
+        "-1",
+        "-4",
+        "-6"
+      ],
+      "answer": 2,
+      "explanation": "Gradient = change in y ÷ change in x = (-10 − 2) ÷ (7 − 4) = -4.",
+      "visual": {
+        "alt": "A schematic straight line joining labelled points A(4, 2) and B(7, -10); use coordinates, not drawn lengths.",
+        "elements": [
+          [
+            "line",
+            75,
+            225,
+            555,
+            225,
+            "ink"
+          ],
+          [
+            "line",
+            75,
+            225,
+            75,
+            30,
+            "ink"
+          ],
+          [
+            "line",
+            140,
+            75,
+            470,
+            185,
+            "blue"
+          ],
+          [
+            "circle",
+            140,
+            75,
+            6,
+            "teal"
+          ],
+          [
+            "circle",
+            470,
+            185,
+            6,
+            "teal"
+          ],
+          [
+            "text",
+            95,
+            115,
+            "A (4, 2)",
+            18
+          ],
+          [
+            "text",
+            365,
+            160,
+            "B (7, -10)",
+            18
+          ],
+          [
+            "text",
+            25,
+            20,
+            "x-y graph · schematic, use labelled coordinates",
+            16
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-a40d61f4410bee3fd9f16c88",
+      "year": 10,
+      "subject": "math",
+      "topic": "speed",
+      "prompt": "A bus travels 180 km from school to a museum in 6 hours. What is its average speed in km/h?",
+      "options": [
+        "36",
+        "30",
+        "40",
+        "37"
+      ],
+      "answer": 1,
+      "explanation": "Average speed = distance ÷ time = 180 ÷ 6 = 30 km/h.",
+      "visual": {
+        "alt": "A school-to-museum route with its distance and travel time.",
+        "elements": [
+          [
+            "line",
+            80,
+            145,
+            515,
+            145,
+            "blue"
+          ],
+          [
+            "circle",
+            80,
+            145,
+            12,
+            "teal"
+          ],
+          [
+            "circle",
+            515,
+            145,
+            12,
+            "gold"
+          ],
+          [
+            "text",
+            50,
+            110,
+            "School",
+            20
+          ],
+          [
+            "text",
+            445,
+            110,
+            "Museum",
+            20
+          ],
+          [
+            "text",
+            220,
+            85,
+            "180 km",
+            20
+          ],
+          [
+            "text",
+            180,
+            205,
+            "6 hours",
+            20
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-bc493b2a3820e58cf189435e",
+      "year": 10,
+      "subject": "math",
+      "topic": "line",
+      "prompt": "A straight-line graph passes through A(1, 2) and B(2, -1). What is its gradient?",
+      "options": [
+        "-3",
+        "-6",
+        "-4",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Gradient = change in y ÷ change in x = (-1 − 2) ÷ (2 − 1) = -3.",
+      "visual": {
+        "alt": "A schematic straight line joining labelled points A(1, 2) and B(2, -1); use coordinates, not drawn lengths.",
+        "elements": [
+          [
+            "line",
+            75,
+            225,
+            555,
+            225,
+            "ink"
+          ],
+          [
+            "line",
+            75,
+            225,
+            75,
+            30,
+            "ink"
+          ],
+          [
+            "line",
+            140,
+            75,
+            470,
+            185,
+            "blue"
+          ],
+          [
+            "circle",
+            140,
+            75,
+            6,
+            "teal"
+          ],
+          [
+            "circle",
+            470,
+            185,
+            6,
+            "teal"
+          ],
+          [
+            "text",
+            95,
+            115,
+            "A (1, 2)",
+            18
+          ],
+          [
+            "text",
+            365,
+            160,
+            "B (2, -1)",
+            18
+          ],
+          [
+            "text",
+            25,
+            20,
+            "x-y graph · schematic, use labelled coordinates",
+            16
+          ]
+        ]
+      },
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-26d8b2882cfaeca6eaa730a9",
+      "year": 10,
+      "subject": "math",
+      "prompt": "A straight line passes through (50, 66) and (58, 66). What is its gradient?",
+      "options": [
+        "-2",
+        "0",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Gradient = change in y ÷ change in x = (66 − 66) ÷ (58 − 50) = 0.",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "math-v1-c5ec3cf9c2e501c47ade91d2",
+      "year": 10,
+      "subject": "math",
+      "prompt": "A straight line passes through (41, 67) and (49, 227). What is its gradient?",
+      "options": [
+        "20",
+        "24",
+        "17",
+        "26"
+      ],
+      "answer": 0,
+      "explanation": "Gradient = change in y ÷ change in x = (227 − 67) ÷ (49 − 41) = 20.",
+      "published": "2026-11-30"
     }
   ],
   "batches": [
@@ -108072,11 +111730,12 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
   "source": "https://www.qcaa.qld.edu.au/p-10/aciq/version-9/learning-areas/p-10-mathematics",
   "curriculum": "Australian Curriculum v9 practice; approximate year alignment, not an assessment",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "language": "en-AU",
   "visualVersion": 1
 }
